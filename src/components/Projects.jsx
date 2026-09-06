@@ -39,7 +39,7 @@ const projects = [
     tags: ['Flutter', 'Python', 'Firebase', 'RAG'],
     type: 'Senior Project',
     link: null,
-    sourceCode: 'https://github.com/ryanXdi',
+    sourceCode: 'https://github.com/ryanXdi/RAG-Agent-for-Lifestyle-Improvement',
     preview: 'wellness',
   },
   {
@@ -49,7 +49,7 @@ const projects = [
     tags: ['Angular', 'TypeScript', 'Strapi', 'Responsive UI'],
     type: 'Third Year Project',
     link: null,
-    sourceCode: 'https://github.com/ryanXdi',
+    sourceCode: 'https://github.com/ryanXdi/mfu-smart-hospital',
     preview: 'hospital',
   },
   {
@@ -59,7 +59,7 @@ const projects = [
     tags: ['Flutter', 'Dart', 'State Management', 'Mobile UI'],
     type: 'Second Year Project',
     link: null,
-    sourceCode: 'https://github.com/ryanXdi',
+    sourceCode: 'https://github.com/ryanXdi/MyToDos',
     preview: 'todos',
   },
 ]
